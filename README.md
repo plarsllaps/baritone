@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Temporary repo** while waiting for the upstream Meteor fork to update to Minecraft 26.4.
+>
+> The 26.4 merge commit was made by **Claude** (an AI), which also wrote the test fix. In-game testing so far covers mining and `#goto`, which work. Other features are untested.
+
 # Baritone
 
 <p align="center">
